@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oxygenia - Premium Masterplan Allocation Matrix</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">OXYGENIA</div>
+        <div class="nav-links">
+            <span class="active-location">Noste Settlement Hub</span>
+        </div>
+    </nav>
+
+    <div class="platform-layout">
+        
+        <main class="map-viewport">
+            <header class="map-header">
+                <span class="section-badge">The Garden of Eden</span>
+                <h1>Masterplan Coordination</h1>
+                <p>Architectural layout of 16 signature plots across Noste's pristine boundaries. Select individual grid metrics to evaluate live spacing parameters.</p>
+            </header>
+
+            <section class="filter-bar">
+                <div class="filter-group">
+                    <label>Terrain Sector</label>
+                    <div class="filter-chips">
+                        <button class="chip active" data-filter="all">All Sectors</button>
+                        <button class="chip" data-filter="Forest Ridge">Forest Ridge</button>
+                        <button class="chip" data-filter="High Meadow">High Meadow</button>
+                        <button class="chip" data-filter="Streamside">Streamside</button>
+                    </div>
+                </div>
+                <div class="counter-badge">
+                    <span id="matchCounter">12 Plots Available</span>
+                </div>
+            </section>
+
+            <div class="map-wrapper">
+                <div class="map-scroll-container">
+                    <svg viewBox="0 0 800 500" class="interactive-vector-map">
+                        <defs>
+                            <pattern id="forestPattern" width="12" height="12" patternUnits="userSpaceOnUse">
+                                <circle cx="6" cy="6" r="1.2" fill="#2C5E43" opacity="0.12"/>
+                            </pattern>
+                            <pattern id="meadowPattern" width="16" height="16" patternUnits="userSpaceOnUse">
+                                <line x1="0" y1="16" x2="16" y2="0" stroke="#C8A261" stroke-width="0.75" opacity="0.08" />
+                            </pattern>
+
+                            <g id="villaLinear">
+                                <rect x="-15" y="-10" width="30" height="20" fill="#727871" opacity="0.15" stroke="#727871" stroke-width="1"/>
+                                <rect x="5" y="14" width="16" height="6" fill="var(--accent-glow)" stroke="var(--accent-sage)" stroke-width="0.75" opacity="0.6"/>
+                                <line x1="-10" y1="-10" x2="-10" y2="-20" stroke="#727871" stroke-width="1" stroke-dasharray="2 2" opacity="0.4"/>
+                            </g>
+
+                            <g id="villaLShape">
+                                <path d="M -20 -15 L 15 -15 L 15 5 L -2 5 L -2 15 L -20 15 Z" fill="#727871" opacity="0.15" stroke="#727871" stroke-width="1"/>
+                                <rect x="5" y="12" width="20" height="10" fill="var(--accent-glow)" stroke="var(--accent-sage)" stroke-width="0.75" opacity="0.6"/>
+                            </g>
+                        </defs>
+
+                        <rect x="10" y="10" width="780" height="480" rx="16" fill="#FDFDFD" stroke="#EAECE9" stroke-width="1" />
+
+                        <g class="map-sector-group" data-sector="Forest Ridge">
+                            <rect x="40" y="40" width="100" height="120" rx="6" class="map-plot available active" data-id="Plot 101" data-sector="Forest Ridge" data-size="1,200 sqm" data-price="54000" data-trees="36" data-status="Available" />
+                            <rect x="40" y="40" width="100" height="120" rx="6" fill="url(#forestPattern)" pointer-events="none" />
+                            <use href="#villaLinear" x="90" y="85" transform="rotate(-10 90 85)" pointer-events="none" />
+                            <text x="90" y="52" class="dimension-label">40m</text>
+                            <text x="48" y="105" class="dimension-label-vertical">30m</text>
+                            <text x="90" y="145" class="plot-label">101</text>
+
+                            <rect x="155" y="40" width="100" height="120" rx="6" class="map-plot available" data-id="Plot 102" data-sector="Forest Ridge" data-size="1,250 sqm" data-price="56250" data-trees="38" data-status="Available" />
+                            <rect x="155" y="40" width="100" height="120" rx="6" fill="url(#forestPattern)" pointer-events="none" />
+                            <use href="#villaLinear" x="205" y="85" transform="rotate(15 205 85)" pointer-events="none" />
+                            <text x="205" y="52" class="dimension-label">41m</text>
+                            <text x="205" y="145" class="plot-label">102</text>
+
+                            <rect x="270" y="40" width="110" height="120" rx="6" class="map-plot reserved" data-id="Plot 103" data-sector="Forest Ridge" data-size="1,400 sqm" data-price="63000" data-trees="44" data-status="Reserved" />
+                            <use href="#villaLShape" x="325" y="85" transform="rotate(5 325 85)" opacity="0.4" pointer-events="none" />
+                            <text x="325" y="52" class="dimension-label">45m</text>
+                            <text x="325" y="145" class="plot-label reserved-label">103 R</text>
+
+                            <rect x="395" y="40" width="110" height="120" rx="6" class="map-plot available" data-id="Plot 104" data-sector="Forest Ridge" data-size="1,350 sqm" data-price="60750" data-trees="40" data-status="Available" />
+                            <rect x="395" y="40" width="110" height="120" rx="6" fill="url(#forestPattern)" pointer-events="none" />
+                            <text x="450" y="105" class="plot-label">104</text>
+
+                            <rect x="520" y="40" width="100" height="120" rx="6" class="map-plot available" data-id="Plot 105" data-sector="Forest Ridge" data-size="1,200 sqm" data-price="54000" data-trees="35" data-status="Available" />
+                            <rect x="520" y="40" width="100" height="120" rx="6" fill="url(#forestPattern)" pointer-events="none" />
+                            <text x="570" y="105" class="plot-label">105</text>
+
+                            <rect x="635" y="40" width="125" height="120" rx="6" class="map-plot reserved" data-id="Plot 106" data-sector="Forest Ridge" data-size="1,600 sqm" data-price="72000" data-trees="52" data-status="Reserved" />
+                            <text x="697" y="105" class="plot-label reserved-label">106 R</text>
+                        </g>
+
+                        <g class="map-sector-group" data-sector="High Meadow">
+                            <rect x="40" y="185" width="130" height="110" rx="6" class="map-plot available" data-id="Plot 201" data-sector="High Meadow" data-size="1,800 sqm" data-price="68400" data-trees="50" data-status="Available" />
+                            <rect x="40" y="185" width="130" height="110" rx="6" fill="url(#meadowPattern)" pointer-events="none" />
+                            <text x="105" y="245" class="plot-label">201</text>
+
+                            <rect x="185" y="185" width="130" height="110" rx="6" class="map-plot available" data-id="Plot 202" data-sector="High Meadow" data-size="1,950 sqm" data-price="74100" data-trees="56" data-status="Available" />
+                            <rect x="185" y="185" width="130" height="110" rx="6" fill="url(#meadowPattern)" pointer-events="none" />
+                            <text x="250" y="245" class="plot-label">202</text>
+
+                            <rect x="330" y="185" width="140" height="110" rx="6" class="map-plot reserved" data-id="Plot 203" data-sector="High Meadow" data-size="2,100 sqm" data-price="79800" data-trees="62" data-status="Reserved" />
+                            <text x="400" y="245" class="plot-label reserved-label">203 R</text>
+
+                            <rect x="485" y="185" width="130" height="110" rx="6" class="map-plot available" data-id="Plot 204" data-sector="High Meadow" data-size="1,850 sqm" data-price="70300" data-trees="52" data-status="Available" />
+                            <rect x="485" y="185" width="130" height="110" rx="6" fill="url(#meadowPattern)" pointer-events="none" />
+                            <text x="550" y="245" class="plot-label">204</text>
+
+                            <rect x="630" y="185" width="130" height="110" rx="6" class="map-plot available" data-id="Plot 205" data-sector="High Meadow" data-size="1,900 sqm" data-price="72200" data-trees="54" data-status="Available" />
+                            <rect x="630" y="185" width="130" height="110" rx="6" fill="url(#meadowPattern)" pointer-events="none" />
+                            <text x="695" y="245" class="plot-label">205</text>
+                        </g>
+
+                        <g class="map-sector-group" data-sector="Streamside">
+                            <rect x="40" y="320" width="160" height="140" rx="6" class="map-plot available" data-id="Plot 301" data-sector="Streamside" data-size="2,400 sqm" data-price="84000" data-trees="72" data-status="Available" />
+                            <text x="120" y="395" class="plot-label">301</text>
+
+                            <rect x="215" y="320" width="160" height="140" rx="6" class="map-plot available" data-id="Plot 302" data-sector="Streamside" data-size="2,550 sqm" data-price="89250" data-trees="78" data-status="Available" />
+                            <text x="295" y="395" class="plot-label">302</text>
+
+                            <rect x="390" y="320" width="180" height="140" rx="6" class="map-plot reserved" data-id="Plot 303" data-sector="Streamside" data-size="2,900 sqm" data-price="101500" data-trees="90" data-status="Reserved" />
+                            <text x="480" y="395" class="plot-label reserved-label">303 Reserved</text>
+
+                            <rect x="585" y="320" width="175" height="140" rx="6" class="map-plot available" data-id="Plot 304" data-sector="Streamside" data-size="2,800 sqm" data-price="98000" data-trees="86" data-status="Available" />
+                            <text x="672" y="395" class="plot-label">304</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="map-legend">
+                <div class="legend-item"><span class="color-dot av-dot"></span> Available Unit</div>
+                <div class="legend-item"><span class="color-dot sel-dot"></span> Selected Coordinates</div>
+                <div class="legend-item"><span class="color-dot res-dot"></span> Allocated Ecosystem</div>
+            </div>
+        </main>
+
+        <aside class="property-sidebar">
+            <div class="sticky-panel">
+                
+                <div class="landscape-preview-frame">
+                    <div id="landscapeFallbackPattern" class="fallback-graphic">
+                        <div class="graphic-circle"></div>
+                    </div>
+                </div>
+
+                <div class="panel-meta-header">
+                    <span class="status-badge available-badge" id="plotStatus">Available</span>
+                    <h2 id="plotId">Plot 101</h2>
+                </div>
+
+                <hr class="divider">
+
+                <div class="property-specs">
+                    <div class="spec-row">
+                        <span class="spec-label">Settlement Sector</span>
+                        <strong class="spec-value" id="plotSector">Forest Ridge</strong>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Net Surface Area</span>
+                        <strong class="spec-value" id="plotSize">1,200 sqm</strong>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Paulownia Tomentosa Index</span>
+                        <strong class="spec-value" id="plotTrees">36 Active Units</strong>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="pricing-box">
+                    <span class="pricing-label">Investment Valuation</span>
+                    <div class="price-tag" id="plotPrice">$54,000</div>
+                    <p class="pricing-notes">Includes decentralized solar setup, high-speed connection arrays, and security zoning.</p>
+                </div>
+
+                <div id="checkoutFormWrapper">
+                    <form class="checkout-form" onsubmit="event.preventDefault(); alert('Ecosystem token reservation initialized. Land ledger processing...');">
+                        <div class="input-group">
+                            <label>Legal Ownership Name</label>
+                            <input type="text" placeholder="E.g., Nodo Khutsishvili" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Secure Communication Email</label>
+                            <input type="email" placeholder="nodo@oxygenia.ge" required>
+                        </div>
+                        <button type="submit" class="btn-submit">Initialize Reservation Ledger</button>
+                    </form>
+                </div>
+
+                <div class="live-tracker-box">
+                    <div class="tracker-header">
+                        <span class="pulse-indicator"></span>
+                        <span class="tracker-title">Live Settlement Ledger</span>
+                    </div>
+                    <div class="tracker-body">
+                        <p id="liveTrackerText">Awaiting network synchronization...</p>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
